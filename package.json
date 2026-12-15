@@ -1,0 +1,12 @@
+{
+  "name": "kanoonai-open-agentic-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KanoonAI open agentic website for the Cognizant Open Agentic Web Challenge",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/run-tests.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}
