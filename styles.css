@@ -1,0 +1,24 @@
+:root{--ink:#14213d;--mut:#5a6a86;--bg:#f4f6fb;--card:#fff;--acc:#1d4ed8;--acc2:#0f766e;--line:#dbe3f0}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#0b1e4b,#1d4ed8 60%,#0f766e);color:#fff;padding:56px 0 44px}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);margin:.1em 0}
+.eyebrow{letter-spacing:.14em;font-size:.78rem;opacity:.85;margin:0}
+.sub{font-size:1.12rem;max-width:46em}.hero a{color:#bcd6ff}
+.by{opacity:.92;max-width:46em}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:20px;padding:28px 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 6px 24px rgba(20,33,61,.06)}
+.card h2{margin-top:0}.card h3{margin-bottom:6px}
+label{display:block;font-weight:600;font-size:.92rem;margin:12px 0}
+input,select,textarea{width:100%;margin-top:5px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-weight:400;background:#fbfcfe}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+button{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;width:100%}
+button:hover{background:#1e40af}button.ghost{background:#eef2ff;color:var(--acc)}
+.reply{font-weight:600;color:var(--acc2);min-height:1.4em}
+.trace{padding-left:1.3em;color:var(--mut);font-size:.92rem}.trace b{color:var(--ink)}
+pre{white-space:pre-wrap;word-break:break-word;background:#0b1e4b;color:#e8efff;border-radius:12px;padding:16px;min-height:280px;font-size:.9rem}
+ul{padding-left:1.2em}.small{font-size:.9rem;color:var(--mut)}
+.foot{padding:10px 20px 40px;color:var(--mut);font-size:.9rem}
