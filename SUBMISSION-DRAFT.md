@@ -1,9 +1,10 @@
 # Devpost submission draft — KanoonAI Open Agentic Website
-(Fill after deploy; replace [PUBLIC URL] and [YOUTUBE URL]. Truthful only.)
+(Deployed 15 Dec 2026. Live: https://kanoonai-open-agentic-web.vercel.app · Repo: https://github.com/hexray1/kanoonai-open-agentic-web · Replace [YOUTUBE URL] after Sir records video. Truthful only.)
 
 **Project name:** KanoonAI — Legal Documents as an Open Agent Network
 **Tagline:** A legal-document agent network published as JSON, running entirely in your browser — no server, no sign-up, no key.
-**Public URL:** [PUBLIC URL]
+**Public URL:** https://kanoonai-open-agentic-web.vercel.app
+**GitHub repo (MIT):** https://github.com/hexray1/kanoonai-open-agentic-web
 **Video:** [YOUTUBE URL] (<2 min, entrant explaining)
 
 ## Inspiration
