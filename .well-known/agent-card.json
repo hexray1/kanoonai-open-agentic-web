@@ -1,0 +1,23 @@
+{
+  "name": "KanoonAI",
+  "description": "KanoonAI legal-document agent network by Infinex (solo founder Pankach Ray, India). Drafts common Indian legal documents locally in the visitor's browser from open templates, with a checklist and risk notes. Template drafts only, not legal advice.",
+  "version": "1.0.0",
+  "publisher": {
+    "name": "Infinex",
+    "founder": "Pankach Ray",
+    "country": "India"
+  },
+  "capabilities": [
+    "draft_document",
+    "list_documents",
+    "list_languages",
+    "explain_document"
+  ],
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text"
+  ],
+  "note": "A2A-style discovery card. The MVP 0.3 runtime loads agent-manifest.json + kanoonai.network.json; this card is optional discovery metadata."
+}
