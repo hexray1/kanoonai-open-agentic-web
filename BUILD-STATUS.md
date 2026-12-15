@@ -1,6 +1,6 @@
 # BUILD STATUS — Cognizant Open Agentic Web Challenge
 
-Updated: 15 Dec 2026 (local build). **Nothing submitted, nothing deployed, no video made.**
+Updated: 15 Dec 2026 night — **DEPLOYED LIVE: https://kanoonai-open-agentic-web.vercel.app** (Vercel CLI prod, project kanoonai-open-agentic-web, GitHub connected). **Repo public MIT: https://github.com/hexray1/kanoonai-open-agentic-web** (18 files). Verified live 200: /, agent.json, kanoonai.network.json, agent-manifest.json, actions.json, .well-known/agent-card.json, runtime/runtime.js; CORS * on JSON. Tests rerun 29/29 pass. **Nothing submitted to Devpost yet, no video made — Sir's own <2min YouTube video still needed.**
 
 ## Verified from official sources (15 Dec 2026)
 
@@ -18,20 +18,20 @@ Updated: 15 Dec 2026 (local build). **Nothing submitted, nothing deployed, no vi
 | Requirement (official rules) | Status |
 |---|---|
 | Working open agentic website, standard web tech, conforms to spec | ✅ Built locally (see below); needs public URL |
-| Public URL containing conforming `.json` agent network | ✅ `kanoonai.network.json` + `agent.json` + `agent-manifest.json` — deploy pending |
+| Public URL containing conforming `.json` agent network | ✅ LIVE https://kanoonai-open-agentic-web.vercel.app — all JSON endpoints verified 200 + CORS |
 | `runtime` file running the network in browser | ✅ `runtime/runtime.js` (deterministic, zero-dep) |
 | Interface for users/agents | ✅ `index.html`/`app.js` + `actions.json` + `window.OpenAgenticWeb` |
 | Optional LLM/key config interface | ✅ BYOK panel (Otari/OpenAI-compatible, key stays in tab) |
 | Agent interacts with website / callable by others | ✅ Live draft/checklist/trace; CORS headers in `vercel.json` for deploy |
 | Text description | ✅ Draft ready: `SUBMISSION-DRAFT.md` |
-| Screenshots (1+) | ❌ TODO after deploy (desktop + mobile) |
+| Screenshots (1+) | ❌ TODO from live URL (desktop + mobile) |
 | **Video <2 min, public YouTube, project in browser, entrant explaining (NOT AI-generated voice)** | ❌ **TODO — Sir's own voice/face. Script ready: `VIDEO-SCRIPT.md`. Do not fake with AI voice.** |
 | Register on Devpost ("Join Hackathon") + submit form | ❌ TODO (needs Sir's Devpost account action/approval) |
 | If Otari used: account email + one problem faced | ⚠️ Only if Sir actually uses Otari — then state truthfully; do not invent |
 | English materials (or translation) | ✅ All English |
 | Free access for judges until judging ends (18 Jan 2027) | ⚠️ Keep deployed URL live through judging |
 | New / significantly updated during submission period | ✅ Built 15 Dec 2026, inside 11 Nov 2026–11 Jan 2027 window; state this in submission |
-| Open source | ✅ MIT `LICENSE`; publish repo at deploy time |
+| Open source | ✅ MIT, public repo https://github.com/hexray1/kanoonai-open-agentic-web |
 
 Judging: Stage 1 pass/fail conformance, then equally weighted Technological Implementation, Design,
 Potential Impact, Quality of the Idea.
