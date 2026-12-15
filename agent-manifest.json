@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "spec_profile": "worldwide-agentic-web-mvp-0.3",
+  "site": {
+    "name": "KanoonAI — Open Agentic Website",
+    "publisher": "Infinex",
+    "founder": "Pankach Ray",
+    "country": "India",
+    "license": "MIT"
+  },
+  "networks": [
+    {
+      "name": "kanoonai",
+      "front_man": "kanoonai_front",
+      "hocon": "kanoonai.network.json",
+      "description": "KanoonAI legal-document agent network by Infinex (solo founder Pankach Ray, India). Drafts common Indian legal documents locally in the visitor's browser from open templates, with a checklist and risk notes. Template drafts only, not legal advice."
+    }
+  ],
+  "llm": {
+    "default_router": "local-deterministic",
+    "default_model": "kanoonai-template-runtime-1.0",
+    "byok": {
+      "supported": true,
+      "protocol": "openai-compatible",
+      "examples": [
+        "Mozilla Otari"
+      ],
+      "note": "Visitor-supplied key stays in the visitor's browser and is sent only to the router they choose. No key is needed for the local demo."
+    }
+  },
+  "peer_policy": "consent",
+  "allowed_peers": [],
+  "actions": {
+    "file": "actions.json",
+    "agentTools": [
+      "list_documents",
+      "list_languages",
+      "draft_document",
+      "explain_document"
+    ]
+  },
+  "runtime": {
+    "file": "runtime/runtime.js",
+    "type": "javascript-module",
+    "server_required": false
+  },
+  "interface": {
+    "file": "index.html"
+  }
+}
