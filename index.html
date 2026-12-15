@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KanoonAI — Open Agentic Website | Infinex</title>
+<meta name="description" content="An open agentic website: a legal-document agent network published as JSON, running entirely in your browser. By Infinex (Pankach Ray, India).">
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" type="application/json" href="agent-manifest.json" title="Agent manifest">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">OPEN AGENTIC WEB · MVP PROFILE 0.3 · MIT OPEN SOURCE</p>
+    <h1>KanoonAI</h1>
+    <p class="sub">A legal-document <strong>agent network that lives on this page</strong>. Its agents are published as plain JSON
+    (<a href="kanoonai.network.json">kanoonai.network.json</a>), discovered via
+    <a href="agent-manifest.json">agent-manifest.json</a>, and run by a browser
+    <a href="runtime/runtime.js">runtime</a> — no server, no sign-up, no key needed.
+    Other agents can call the same <a href="actions.json">site actions</a> you use below.</p>
+    <p class="by">Built by <strong>Pankach Ray</strong>, solo founder of <strong>Infinex</strong> (India) — one of 25 AI products
+    including KanoonAI, Aurevon and ZINGO. This open demo ships 8 document templates and 6 languages locally.</p>
+    <div class="badges"><span>✓ Runs in your browser</span><span>✓ Agents as JSON</span><span>✓ No data leaves this page</span><span>✓ BYOK optional</span></div>
+  </div>
+</header>
+
+<main class="wrap grid">
+  <section class="card" aria-labelledby="ask-h">
+    <h2 id="ask-h">1 · Ask the agent network</h2>
+    <label>What do you need?
+      <input id="message" type="text" placeholder="e.g. rent agreement for my flat / freelance contract / NDA">
+    </label>
+    <div class="row">
+      <label>Document
+        <select id="documentId"></select>
+      </label>
+      <label>Language (headings)
+        <select id="language"></select>
+      </label>
+    </div>
+    <div class="row">
+      <label>Party A (you / first party)<input id="partyA" type="text" placeholder="Full name"></label>
+      <label>Party B<input id="partyB" type="text" placeholder="Full name"></label>
+    </div>
+    <div class="row">
+      <label>Amount (₹ / fee)<input id="amount" type="text" placeholder="e.g. ₹12,000 per month"></label>
+      <label>Duration<input id="duration" type="text" placeholder="e.g. 11 months"></label>
+    </div>
+    <div class="row">
+      <label>City<input id="city" type="text" placeholder="e.g. Guwahati"></label>
+      <label>Date<input id="date" type="date"></label>
+    </div>
+    <label>Detail (scope / facts / purpose)
+      <textarea id="detail" rows="2" placeholder="One clear sentence — this goes into the draft"></textarea>
+    </label>
+    <button id="draftBtn" type="button">Draft with agents →</button>
+    <p id="reply" class="reply" role="status"></p>
+    <h3>Agent trace</h3>
+    <ol id="trace" class="trace"><li>Waiting — press “Draft with agents”.</li></ol>
+  </section>
+
+  <section class="card" aria-labelledby="out-h">
+    <h2 id="out-h">2 · Your draft</h2>
+    <pre id="output">Your draft will appear here. Template draft only — not legal advice.</pre>
+    <div class="row">
+      <button id="copyBtn" type="button" class="ghost">Copy draft</button>
+      <button id="downloadBtn" type="button" class="ghost">Download .txt</button>
+    </div>
+    <h3>Before you sign — checklist</h3>
+    <ul id="checklist"></ul>
+    <h3>Risk notes</h3>
+    <ul id="risks"></ul>
+  </section>
+
+  <section class="card" aria-labelledby="net-h">
+    <h2 id="net-h">3 · The published agent network</h2>
+    <p>Five agents, declared as data — inspect them like HTML source:</p>
+    <ul id="agents"></ul>
+    <p class="small">Files other agents use:
+      <a href="agent-manifest.json">agent-manifest.json</a> ·
+      <a href="kanoonai.network.json">kanoonai.network.json</a> ·
+      <a href="agent.json">agent.json</a> ·
+      <a href="actions.json">actions.json</a> ·
+      <a href="links.json">links.json</a> ·
+      <a href=".well-known/agent-card.json">.well-known/agent-card.json</a>
+    </p>
+    <p class="small" id="selfcheck">Self-check: running…</p>
+  </section>
+
+  <section class="card" aria-labelledby="byok-h">
+    <h2 id="byok-h">4 · Optional: bring your own LLM</h2>
+    <p class="small">The local runtime needs no key. If you want an LLM to polish a draft, point it at your own
+    OpenAI-compatible router (for example Mozilla Otari). Your key stays in this browser tab and is sent
+    only to the router you enter — never to this site or any peer site.</p>
+    <label>Router base URL<input id="byokUrl" type="url" placeholder="https://…/v1"></label>
+    <label>Model<input id="byokModel" type="text" placeholder="model name"></label>
+    <label>Your API key<input id="byokKey" type="password" autocomplete="off" placeholder="stays in this tab"></label>
+    <button id="byokBtn" type="button" class="ghost">Polish draft with my LLM</button>
+    <p id="byokStatus" class="small" role="status"></p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>KanoonAI open agentic website · Infinex · MIT licence · Template drafts for discussion, not legal advice —
+  get documents reviewed by a qualified lawyer before signing.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
