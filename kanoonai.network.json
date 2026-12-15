@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "name": "kanoonai",
+    "description": "KanoonAI legal-document agent network by Infinex (solo founder Pankach Ray, India). Drafts common Indian legal documents locally in the visitor's browser from open templates, with a checklist and risk notes. Template drafts only, not legal advice.",
+    "version": "1.0.0",
+    "spec_profile": "worldwide-agentic-web-mvp-0.3",
+    "license": "MIT"
+  },
+  "llm_config": {
+    "default": {
+      "provider": "local-deterministic",
+      "model": "kanoonai-template-runtime-1.0",
+      "note": "Works with no API key and no server. Visitors may optionally configure their own OpenAI-compatible router (e.g. Mozilla Otari) in the page settings; their key stays in their browser."
+    }
+  },
+  "tools": [
+    {
+      "name": "kanoonai_front",
+      "function": {
+        "description": "Front agent. Understands what document the visitor needs and delegates to specialists.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "message": {
+              "type": "string"
+            },
+            "documentId": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string",
+              "enum": [
+                "en",
+                "hi",
+                "as",
+                "bn",
+                "ta",
+                "te"
+              ]
+            },
+            "partyA": {
+              "type": "string"
+            },
+            "partyB": {
+              "type": "string"
+            },
+            "amount": {
+              "type": "string"
+            },
+            "duration": {
+              "type": "string"
+            },
+            "city": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "detail": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "instructions": "You are KanoonAI's front agent. Identify the document the visitor needs, delegate drafting to clause_builder, localisation to language_agent and review to risk_checker. Never claim to be a lawyer; every draft is a template for discussion and needs lawyer review before signing.",
+      "tools": [
+        "document_picker",
+        "clause_builder",
+        "language_agent",
+        "risk_checker"
+      ]
+    },
+    {
+      "name": "document_picker",
+      "function": {
+        "description": "Picks the right document template from the visitor's words."
+      },
+      "instructions": "Match the visitor's need to one published template (rent, freelance, NDA, affidavit, loan, offer letter, MoU, legal notice). If unsure, list the options and ask.",
+      "tools": []
+    },
+    {
+      "name": "clause_builder",
+      "function": {
+        "description": "Builds the draft clauses from the open template and the visitor's fields; marks missing fields [TO FILL]."
+      },
+      "instructions": "Fill only what the visitor provided. Never invent names, amounts or dates; mark missing fields clearly.",
+      "tools": []
+    },
+    {
+      "name": "language_agent",
+      "function": {
+        "description": "Localises headings and the disclaimer into the visitor's chosen language."
+      },
+      "instructions": "Localise headings/disclaimer honestly; state plainly when the clause body remains English in this demo.",
+      "tools": []
+    },
+    {
+      "name": "risk_checker",
+      "function": {
+        "description": "Adds a signing checklist and plain-language risk notes."
+      },
+      "instructions": "Warn about stamp duty, registration, proof of payment and lawyer review where relevant. No legal advice.",
+      "tools": []
+    }
+  ],
+  "site_actions": [
+    "list_documents",
+    "list_languages",
+    "draft_document",
+    "explain_document"
+  ],
+  "capabilities": [
+    "draft_document",
+    "list_documents",
+    "list_languages",
+    "explain_document"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "as",
+    "bn",
+    "ta",
+    "te"
+  ],
+  "documents": [
+    "rent_agreement",
+    "freelance_contract",
+    "nda",
+    "affidavit",
+    "loan_agreement",
+    "employment_offer",
+    "partnership_mou",
+    "legal_notice"
+  ]
+}
