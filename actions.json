@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "actions": [
+    {
+      "name": "list_documents",
+      "effect": "read",
+      "description": "List document templates this site can draft.",
+      "input_schema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "list_languages",
+      "effect": "read",
+      "description": "List supported heading/disclaimer languages.",
+      "input_schema": {
+        "type": "object",
+        "properties": {}
+      }
+    },
+    {
+      "name": "draft_document",
+      "effect": "write-local",
+      "description": "Draft a document locally in the browser. Nothing is sent to a server.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "documentId"
+        ],
+        "properties": {
+          "documentId": {
+            "type": "string"
+          },
+          "language": {
+            "type": "string"
+          },
+          "partyA": {
+            "type": "string"
+          },
+          "partyB": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "name": "explain_document",
+      "effect": "read",
+      "description": "Explain a template: purpose, audience, checklist, risks.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "documentId"
+        ],
+        "properties": {
+          "documentId": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}
