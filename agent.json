@@ -1,0 +1,43 @@
+{
+  "name": "KanoonAI — Open Agentic Website",
+  "description": "KanoonAI legal-document agent network by Infinex (solo founder Pankach Ray, India). Drafts common Indian legal documents locally in the visitor's browser from open templates, with a checklist and risk notes. Template drafts only, not legal advice.",
+  "publisher": {
+    "name": "Infinex",
+    "founder": "Pankach Ray",
+    "country": "India",
+    "url": "https://infinexai.vercel.app"
+  },
+  "spec_profile": "worldwide-agentic-web-mvp-0.3",
+  "manifest": "agent-manifest.json",
+  "network": "kanoonai.network.json",
+  "runtime": "runtime/runtime.js",
+  "interface": "index.html",
+  "actions": "actions.json",
+  "links": "links.json",
+  "license": "MIT",
+  "capabilities": [
+    "draft_document",
+    "list_documents",
+    "list_languages",
+    "explain_document"
+  ],
+  "documents": [
+    "rent_agreement",
+    "freelance_contract",
+    "nda",
+    "affidavit",
+    "loan_agreement",
+    "employment_offer",
+    "partnership_mou",
+    "legal_notice"
+  ],
+  "languages": [
+    "en",
+    "hi",
+    "as",
+    "bn",
+    "ta",
+    "te"
+  ],
+  "note": "Public URL to be added after deployment; see BUILD-STATUS.md. This file is the human/agent-readable card; agent-manifest.json is the spec manifest."
+}
