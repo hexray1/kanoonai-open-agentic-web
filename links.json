@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "networks": {
+    "kanoonai": {}
+  },
+  "note": "No peer networks are bound by default. A peer is contacted only after explicit visitor consent (peer_policy: consent)."
+}
